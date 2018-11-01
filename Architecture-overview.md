@@ -3,7 +3,7 @@ I have worked in several companies, involved in many projects and have seen that
 Well, that is the problem! You couldn't make high quality software without applying a good architecture regardless which framework, database, tools... are used. Maybe you're making more and more technical debts even your knowledge about Android platform / SDK is pretty good.
 
 ## The clean architecture
-Over the last several years we’ve seen a whole range of ideas regarding software architecture, but I found that the clean architecture is a better one, it integrates all of these architectures into a single actionable idea. I don't talk about its principle which you can find [here][1], but how to apply it into an Android application.
+Over the last several years we’ve seen a whole range of ideas regarding software architecture, but I found that the clean architecture is a better one, it integrates all of these architectures into a single actionable idea. I don't talk about its principle which you can find [here][1], but more about how we apply it into an Android project.
 
 ![the clean architecture](http://blog.cleancoder.com/uncle-bob/images/2012-08-13-the-clean-architecture/CleanArchitecture.jpg)
 
