@@ -18,7 +18,7 @@ Depends on the project and team size, there are many solutions for modularizing 
 
 ![modularization](https://github.com/duyp/clean-architecture-android/blob/master/documentation/images/clean-architecture-modules.png)
 
-To support [dynamic delivery features][3], we might need to split up the app into multiple feature modules, I will try to find a better solution later. Either presentation layer or the whole circles could be splited up.
+To support [dynamic delivery features][3], we might need to split up the app into multiple feature modules, I will try to find a better solution later. Either presentation layer or the whole circles could be split up.
 
 [1]: http://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html
 [2]: https://crosp.net/blog/software-architecture/clean-architecture-part-1-databse-vs-domain/
