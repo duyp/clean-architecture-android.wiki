@@ -14,11 +14,13 @@ Anyway, some important things should be noted:
 - **Data transformation between layers**: data passing across boundaries should be isolated and simple structure. For example to get data from DB or API, you have to annotate the model object with some tool specifications to make the query work, then you shouldn't modify your domain model to work with specific DB or API, this violates dependency rules since domain shouldn't care about DB or API. Therefore you should have a clean object for DB, one for API, then map them to domain model before passing it.
 
 ## Layers and Modularization
-This diagram represents how we modularize an Android project with clean architecture:
+Depends on the project and team size, there are many solutions for modularizing an Android project. This diagram represents how we organize small **to medium Android** projects with clean architecture:
 
 ![modularization](https://github.com/duyp/clean-architecture-android/blob/master/documentation/images/clean-architecture-modules.png)
 
+To support [dynamic delivery features][3], we might need to split up the app into multiple feature modules, I will try to find a better solution later. Either presentation layer or the whole circles could be split up.
 
 [1]: http://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html
 [2]: https://crosp.net/blog/software-architecture/clean-architecture-part-1-databse-vs-domain/
 [rx-java]: https://github.com/ReactiveX/RxJava
+[3]: https://developer.android.com/studio/projects/dynamic-delivery
